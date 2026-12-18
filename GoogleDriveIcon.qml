@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // A plain uppercase "G" — deliberately not Google's actual triangular Drive
 // logo, just a distinct glyph for the bar. Same reasoning as the sister
@@ -11,7 +12,7 @@ Item {
   id: root
 
   property real iconSize: Style.font.icon
-  property color color: Color.foreground
+  property color color: Commons.Color.foreground
 
   width: iconSize
   height: iconSize
