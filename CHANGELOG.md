@@ -2,6 +2,13 @@
 
 All notable changes to this plugin. Versions match `manifest.json`.
 
+## 0.2.1 — 2026-12-18
+
+### Fixed
+- Compatibility with Omarchy 4.5 / 4.6+. Qt 6.12 adds its own `QtQuick.Color`
+  type, which hides the theme's `Color` unless it is qualified, so the theme
+  colors came back undefined. They are now read as `Commons.Color.*`.
+
 ## 0.2.0 — 2026-09-26
 
 ### Added
